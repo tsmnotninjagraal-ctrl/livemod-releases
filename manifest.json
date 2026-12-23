@@ -1,16 +1,16 @@
 {
   "app": "LiveMod",
-  "version": "0.21.0",
-  "notes": "自動アップデートに対応しました",
-  "date": "2026-12-23T00:13:22.207Z",
+  "version": "0.22.1",
+  "notes": "ぴこりんくがなくても動くようになりました。宇宙レーザー砲をオリジナル演出に。TikTok につながらない人(ライブの部屋が見つからない)向けの対策を入れました。",
+  "date": "2026-12-23T01:44:37.514Z",
   "groups": [
     {
       "name": "exe",
       "label": "本体",
-      "asset": "exe-9fbfbc6141ba.zip",
-      "hash": "9fbfbc6141ba38b256ff73c6ee1f9ae6f2ff113edfc409c7e0d39d45861a2355",
-      "sha256": "894ebd759f6d3f470effc3c9c33ddcca49344f90c635430053e90699b81be500",
-      "size": 22366588,
+      "asset": "exe-a6bc7d1aaf69.zip",
+      "hash": "a6bc7d1aaf69d5346da3ff07c6f642d46409866ef44a9fbc43d3ff95e87a2c8e",
+      "sha256": "c6c488368f8556c8c7bca31b824108ecc0fc8be7cefd43bbbcd2cedd273ccabf",
+      "size": 22383530,
       "files": 3
     },
     {
@@ -61,12 +61,12 @@
     {
       "name": "app-ui",
       "label": "画面",
-      "asset": "app-ui-e0c7d3b65847.zip",
-      "hash": "e0c7d3b6584728b07c0ed6d8b59eb54efa128ba91ae8c38880b5ec0fe362f48d",
-      "sha256": "3d61205b2dc4ea6753f19ce92b56fd6777127465201dccc5b4d4ca9077b8c850",
-      "size": 65616,
+      "asset": "app-ui-c3ad71bd83b7.zip",
+      "hash": "c3ad71bd83b728343ee63b34f242d1a5d1fc34af873a8f2f274f29d59dc1062e",
+      "sha256": "e4aa0d2ba76bc52605b07a76c9035847a772d36fb8e3591a593d0a7f62980d31",
+      "size": 65557,
       "files": 9
     }
   ],
-  "sig": "FJSpMQxsjoiyGKRaVBHroBgRbmAxD9aKbyZz7EWBwn5/iF+kznNIVdDEfEhkuHdrK9KeQmMHL3KQajfpgpE7Cw=="
+  "sig": "yuYHhxVslNB7elMFIEhOkGXL69MMsOk9ITT38euoEjvZMwUIKNKtpFsBm6IKgI77gWFnSWNXu/Jrru5OSSLDAQ=="
 }
