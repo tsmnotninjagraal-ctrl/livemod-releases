@@ -1,16 +1,16 @@
 {
   "app": "LiveMod",
-  "version": "0.24.1",
-  "notes": "ダンス化け物は ねば〜る君(10コイン)で出るようにしました。",
-  "date": "2026-12-23T04:29:10.472Z",
+  "version": "0.24.2",
+  "notes": "TikTok に接続を止められた(DEVICE_BLOCKED)とき、端末情報を変えて自動でつなぎ直すようにしました。PCごとに端末情報がばらけるので、止められにくくなります。",
+  "date": "2026-12-23T04:34:12.270Z",
   "groups": [
     {
       "name": "exe",
       "label": "本体",
-      "asset": "exe-93d71bc0e5a7.zip",
-      "hash": "93d71bc0e5a721abfb4b26ac30cceb6ff6f9df1684c3876ea3fbd11df9bf22ee",
-      "sha256": "a84451ff99d912ef86ffb254e85c95dda0d9a0bfb3e93949c7aad572ac17cefe",
-      "size": 22386240,
+      "asset": "exe-0e59db023090.zip",
+      "hash": "0e59db023090f13743881808d791079d6cc095aa664946662a5e8a9cc9a3384c",
+      "sha256": "700f87622e799f16c2557e020ef66c15b214f96d421f20ee2acede39c259bdff",
+      "size": 22386908,
       "files": 3
     },
     {
@@ -68,5 +68,5 @@
       "files": 9
     }
   ],
-  "sig": "7dv+5j/MVDpY3YcKL9UZQBGCVPENepE0YT/Fyt7E28ehrbakvZyEP+zKTX5/RDfVLfBG6VaElYzUNgdfjz3FBw=="
+  "sig": "O+PiS6dDPjkaALantT1Sis6Y1gm41p1S4WG2+BLsdlpUfFc039uc8CxG+61I4+R7bKjHbeNZK4GMV5UKQDmGBw=="
 }
