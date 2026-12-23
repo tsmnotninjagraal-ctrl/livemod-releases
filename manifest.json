@@ -1,16 +1,16 @@
 {
   "app": "LiveMod",
-  "version": "0.23.0",
-  "notes": "連打したギフトが反映されないことがある問題を直しました(連打の数え方・必要数に届かない分の持ち越し)\nLiveMod を先につないでから配信を始めても、ギフトが届くようにしました\n帰れない昇降機: ±WIN を3に、WIN 大増加・大減少を30に\n帰れない昇降機: 強化アイコン付き化け物を追加(ハートミー・赤く光ってとても速い)\n帰れない昇降機: アイコン付き化け物の足を1.25倍に\n帰れない昇降機: つよい化け物の連打を2倍、ボスの連打を400回に\n帰れない昇降機: ラスト15階は敵の足が2倍(設定で変えられます)\n帰れない昇降機: 停電を5秒長く、ルーレットに15人を追加\n帰れない昇降機: 5階戻る/進む → 30階戻る/進む、最上階へ を外しました、神隠し → マイナス1人\nアップデートの詳細が見られるようにしました",
-  "date": "2026-12-23T02:48:06.620Z",
+  "version": "0.24.0",
+  "notes": "帰れない昇降機: ロケランの男(奥で構えて撃ってくる)、天井から落ちてくるもの、ダンス化け物(DJレコード・曲つき)を追加。\nラスト15階は人間も2倍速に。序盤から化け物が多めに出る。皮かぶり・車椅子が出やすくなった。\n人数ルーレットに10・15・20・25を追加。30階戻る → 最上階に戻る。\n人間はエール(5コイン)、お札は G.O.A.T.バスカー(20コイン)に。いいね100回で化け物、フォローで弱扉故障(2回連打)。\n乗せた人とWINの表示を扉の中の左側に移動。\n停電・倍速・扉故障が、やられた直後や移動中に消えてしまうことがあった問題を直しました。\n自動アップデートで開き直らないことがある問題を直しました。",
+  "date": "2026-12-23T04:18:34.658Z",
   "groups": [
     {
       "name": "exe",
       "label": "本体",
-      "asset": "exe-a5bb8ce7a799.zip",
-      "hash": "a5bb8ce7a7992d12dc3287359f6d67a35a20766de5fd3dfdf8ac528e2064ceb0",
-      "sha256": "2e36cd5242cb968a4fe5c6ce23ec92d605ec640fee5fb0533ce2e61a33f1fd7e",
-      "size": 22385310,
+      "asset": "exe-9a4b42d50ceb.zip",
+      "hash": "9a4b42d50cebbbc67db558758774c981e8bced41eaeace4c83c15c7fd5302410",
+      "sha256": "1e90499a5ce2ed677fa1a394f0860a4b9e2dd479d8c47a91e9123dc60adf9ec5",
+      "size": 22386132,
       "files": 3
     },
     {
@@ -43,11 +43,11 @@
     {
       "name": "app-elevator",
       "label": "昇降機",
-      "asset": "app-elevator-711116f8b2a1.zip",
-      "hash": "711116f8b2a1ca292f70399b26318f63993992f172b1380c5a7f562dcb026b9c",
-      "sha256": "66a4b5ca689feeb0755e002cb75c1fbe429e26094ca19fd18c069b0c9f9b913a",
-      "size": 11096556,
-      "files": 98
+      "asset": "app-elevator-e9a020da38fb.zip",
+      "hash": "e9a020da38fbf8c63d6fab80cc64a6581fa1bac6061f3530b3f3647a7a528794",
+      "sha256": "51c35f081f02ec30a093649adef9fbddeea7f84b9208ce15cfbf5b75003d0326",
+      "size": 11617526,
+      "files": 104
     },
     {
       "name": "app-fonts",
@@ -68,5 +68,5 @@
       "files": 9
     }
   ],
-  "sig": "vsENbQOWJkmY+zkZZN2E1W+sUhbD7SfrUQDLDRx642806aa4cGW3lCpV6/rLO2lbQrNa9Tmbe8lxXmmGqt0pAQ=="
+  "sig": "PeFoXqpvjeJ8iAyUgXs+a/cJNnf8H48wTiTGGgDkDvTBRAN6RSwNtKocPX95+ZsBy7sqJxwePuIoIukzP5dlDg=="
 }
