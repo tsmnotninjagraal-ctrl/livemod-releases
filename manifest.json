@@ -1,0 +1,72 @@
+{
+  "app": "LiveMod",
+  "version": "0.21.0",
+  "notes": "自動アップデートに対応しました",
+  "date": "2026-12-23T00:13:22.207Z",
+  "groups": [
+    {
+      "name": "exe",
+      "label": "本体",
+      "asset": "exe-9fbfbc6141ba.zip",
+      "hash": "9fbfbc6141ba38b256ff73c6ee1f9ae6f2ff113edfc409c7e0d39d45861a2355",
+      "sha256": "894ebd759f6d3f470effc3c9c33ddcca49344f90c635430053e90699b81be500",
+      "size": 22366588,
+      "files": 3
+    },
+    {
+      "name": "runtime",
+      "label": "部品(frida など)",
+      "asset": "runtime-08e0c47eedb1.zip",
+      "hash": "08e0c47eedb1ebd16593c8f5b336b911238e88d7b6c9d5d3006042ee79ca7ebc",
+      "sha256": "fe539b05a7f2de545ac3c516c99e0334a2acb98d9af925c0fdbb80085eaee414",
+      "size": 75870150,
+      "files": 7626
+    },
+    {
+      "name": "app-mod",
+      "label": "演出の画像・音",
+      "asset": "app-mod-64c1480c414f.zip",
+      "hash": "64c1480c414f4a23dbfba396e1b055927a6b834fe2939490ee5c04f79f906813",
+      "sha256": "cd9b9dcd68462a0ee297eeec16f81efa949c5a39b40b05fd7d37726bba48e149",
+      "size": 40215475,
+      "files": 27
+    },
+    {
+      "name": "app-assets",
+      "label": "ギフト画像",
+      "asset": "app-assets-e4b577d362a6.zip",
+      "hash": "e4b577d362a67f6e8c2e7d924d838289563a91a5e9a600605f0a5b50d22a4a07",
+      "sha256": "61084695301554dbf63c4f246841741f81d9e8c6d245b393a900ce1c2c1f2edb",
+      "size": 51676914,
+      "files": 1767
+    },
+    {
+      "name": "app-elevator",
+      "label": "昇降機",
+      "asset": "app-elevator-7662ba1bb4df.zip",
+      "hash": "7662ba1bb4df414234b56eefb9048a1428208bf44d4c3ee3192e20dd307a3551",
+      "sha256": "f29930ba1017e49bf067d97b13ce3270cd20b61622d11f6be24c02c2cc73aa68",
+      "size": 11088417,
+      "files": 97
+    },
+    {
+      "name": "app-fonts",
+      "label": "フォント",
+      "asset": "app-fonts-ae1114a92bfd.zip",
+      "hash": "ae1114a92bfd1170ac13f8db296eb2a3b87707dce3e83b7feb9c520a2dbbeb20",
+      "sha256": "03ea08b171d2f5fbcf04db08f9e79e8421acfd6fe95a6b031bc8d84f7248abe7",
+      "size": 5435987,
+      "files": 257
+    },
+    {
+      "name": "app-ui",
+      "label": "画面",
+      "asset": "app-ui-e0c7d3b65847.zip",
+      "hash": "e0c7d3b6584728b07c0ed6d8b59eb54efa128ba91ae8c38880b5ec0fe362f48d",
+      "sha256": "3d61205b2dc4ea6753f19ce92b56fd6777127465201dccc5b4d4ca9077b8c850",
+      "size": 65616,
+      "files": 9
+    }
+  ],
+  "sig": "FJSpMQxsjoiyGKRaVBHroBgRbmAxD9aKbyZz7EWBwn5/iF+kznNIVdDEfEhkuHdrK9KeQmMHL3KQajfpgpE7Cw=="
+}
