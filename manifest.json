@@ -1,16 +1,16 @@
 {
   "app": "LiveMod",
-  "version": "0.22.1",
-  "notes": "ぴこりんくがなくても動くようになりました。宇宙レーザー砲をオリジナル演出に。TikTok につながらない人(ライブの部屋が見つからない)向けの対策を入れました。",
-  "date": "2026-12-23T01:44:37.514Z",
+  "version": "0.23.0",
+  "notes": "連打したギフトが反映されないことがある問題を直しました(連打の数え方・必要数に届かない分の持ち越し)\nLiveMod を先につないでから配信を始めても、ギフトが届くようにしました\n帰れない昇降機: ±WIN を3に、WIN 大増加・大減少を30に\n帰れない昇降機: 強化アイコン付き化け物を追加(ハートミー・赤く光ってとても速い)\n帰れない昇降機: アイコン付き化け物の足を1.25倍に\n帰れない昇降機: つよい化け物の連打を2倍、ボスの連打を400回に\n帰れない昇降機: ラスト15階は敵の足が2倍(設定で変えられます)\n帰れない昇降機: 停電を5秒長く、ルーレットに15人を追加\n帰れない昇降機: 5階戻る/進む → 30階戻る/進む、最上階へ を外しました、神隠し → マイナス1人\nアップデートの詳細が見られるようにしました",
+  "date": "2026-12-23T02:48:06.620Z",
   "groups": [
     {
       "name": "exe",
       "label": "本体",
-      "asset": "exe-a6bc7d1aaf69.zip",
-      "hash": "a6bc7d1aaf69d5346da3ff07c6f642d46409866ef44a9fbc43d3ff95e87a2c8e",
-      "sha256": "c6c488368f8556c8c7bca31b824108ecc0fc8be7cefd43bbbcd2cedd273ccabf",
-      "size": 22383530,
+      "asset": "exe-a5bb8ce7a799.zip",
+      "hash": "a5bb8ce7a7992d12dc3287359f6d67a35a20766de5fd3dfdf8ac528e2064ceb0",
+      "sha256": "2e36cd5242cb968a4fe5c6ce23ec92d605ec640fee5fb0533ce2e61a33f1fd7e",
+      "size": 22385310,
       "files": 3
     },
     {
@@ -43,11 +43,11 @@
     {
       "name": "app-elevator",
       "label": "昇降機",
-      "asset": "app-elevator-7662ba1bb4df.zip",
-      "hash": "7662ba1bb4df414234b56eefb9048a1428208bf44d4c3ee3192e20dd307a3551",
-      "sha256": "f29930ba1017e49bf067d97b13ce3270cd20b61622d11f6be24c02c2cc73aa68",
-      "size": 11088417,
-      "files": 97
+      "asset": "app-elevator-711116f8b2a1.zip",
+      "hash": "711116f8b2a1ca292f70399b26318f63993992f172b1380c5a7f562dcb026b9c",
+      "sha256": "66a4b5ca689feeb0755e002cb75c1fbe429e26094ca19fd18c069b0c9f9b913a",
+      "size": 11096556,
+      "files": 98
     },
     {
       "name": "app-fonts",
@@ -61,12 +61,12 @@
     {
       "name": "app-ui",
       "label": "画面",
-      "asset": "app-ui-c3ad71bd83b7.zip",
-      "hash": "c3ad71bd83b728343ee63b34f242d1a5d1fc34af873a8f2f274f29d59dc1062e",
-      "sha256": "e4aa0d2ba76bc52605b07a76c9035847a772d36fb8e3591a593d0a7f62980d31",
-      "size": 65557,
+      "asset": "app-ui-a0d07d48f77a.zip",
+      "hash": "a0d07d48f77ab8e874659356d925f50f2d05797211ded305ac4df30c8776a196",
+      "sha256": "4648e3927c66d09c52e96846d10dded80bddb12ff2dd7aab8cb19fabbda74094",
+      "size": 65872,
       "files": 9
     }
   ],
-  "sig": "yuYHhxVslNB7elMFIEhOkGXL69MMsOk9ITT38euoEjvZMwUIKNKtpFsBm6IKgI77gWFnSWNXu/Jrru5OSSLDAQ=="
+  "sig": "vsENbQOWJkmY+zkZZN2E1W+sUhbD7SfrUQDLDRx642806aa4cGW3lCpV6/rLO2lbQrNa9Tmbe8lxXmmGqt0pAQ=="
 }
