@@ -1,16 +1,16 @@
 {
   "app": "LiveMod",
-  "version": "0.24.0",
-  "notes": "帰れない昇降機: ロケランの男(奥で構えて撃ってくる)、天井から落ちてくるもの、ダンス化け物(DJレコード・曲つき)を追加。\nラスト15階は人間も2倍速に。序盤から化け物が多めに出る。皮かぶり・車椅子が出やすくなった。\n人数ルーレットに10・15・20・25を追加。30階戻る → 最上階に戻る。\n人間はエール(5コイン)、お札は G.O.A.T.バスカー(20コイン)に。いいね100回で化け物、フォローで弱扉故障(2回連打)。\n乗せた人とWINの表示を扉の中の左側に移動。\n停電・倍速・扉故障が、やられた直後や移動中に消えてしまうことがあった問題を直しました。\n自動アップデートで開き直らないことがある問題を直しました。",
-  "date": "2026-12-23T04:18:34.658Z",
+  "version": "0.24.1",
+  "notes": "ダンス化け物は ねば〜る君(10コイン)で出るようにしました。",
+  "date": "2026-12-23T04:29:10.472Z",
   "groups": [
     {
       "name": "exe",
       "label": "本体",
-      "asset": "exe-9a4b42d50ceb.zip",
-      "hash": "9a4b42d50cebbbc67db558758774c981e8bced41eaeace4c83c15c7fd5302410",
-      "sha256": "1e90499a5ce2ed677fa1a394f0860a4b9e2dd479d8c47a91e9123dc60adf9ec5",
-      "size": 22386132,
+      "asset": "exe-93d71bc0e5a7.zip",
+      "hash": "93d71bc0e5a721abfb4b26ac30cceb6ff6f9df1684c3876ea3fbd11df9bf22ee",
+      "sha256": "a84451ff99d912ef86ffb254e85c95dda0d9a0bfb3e93949c7aad572ac17cefe",
+      "size": 22386240,
       "files": 3
     },
     {
@@ -68,5 +68,5 @@
       "files": 9
     }
   ],
-  "sig": "PeFoXqpvjeJ8iAyUgXs+a/cJNnf8H48wTiTGGgDkDvTBRAN6RSwNtKocPX95+ZsBy7sqJxwePuIoIukzP5dlDg=="
+  "sig": "7dv+5j/MVDpY3YcKL9UZQBGCVPENepE0YT/Fyt7E28ehrbakvZyEP+zKTX5/RDfVLfBG6VaElYzUNgdfjz3FBw=="
 }
